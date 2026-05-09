@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Billing System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Mini Shop Billing</h1>
+
+  <input type="text" id="search" placeholder="Search product...">
+  <ul id="suggestions"></ul>
+
+  <div id="bill">
+    <h2>Bill</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Product</th>
+          <th>Price</th>
+          <th>Qty</th>
+          <th>Total</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="bill-items"></tbody>
+    </table>
+    <h3 id="grand-total">Grand Total: ₹0</h3>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
